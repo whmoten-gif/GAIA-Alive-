@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GAIA Alive — Character Creation</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="hero">
+        <p class="eyebrow">GAIA Alive</p>
+        <h1>Character Creation</h1>
+        <p>Begin as one of five GAIA classes, select your Superb abilities, and define your race structure for entry into a shared fantasy world.</p>
+      </section>
+      <section class="creator" aria-label="Character creation form">
+        <form id="character-form" class="panel form-panel">
+          <h2>Build Your Character</h2>
+          <label>Character Name <input id="character-name" name="characterName" placeholder="Ari Moonforge" required /></label>
+          <div class="grid-two">
+            <label>GAIA Class <select id="class-select" name="gaiaClass"></select></label>
+            <label>Race Name <input id="race-name" name="raceName" placeholder="Human" required /></label>
+            <label>Race Type <select id="type-select" name="raceType"></select></label>
+            <label>Race Size <select id="size-select" name="raceSize"></select></label>
+          </div>
+          <fieldset>
+            <legend>Choose Superb Abilities</legend>
+            <p id="superb-help"></p>
+            <div id="ability-options" class="abilities"></div>
+          </fieldset>
+        </form>
+        <aside class="panel summary-panel" aria-live="polite">
+          <h2>Starting Sheet</h2>
+          <div id="summary"></div>
+        </aside>
+      </section>
+      <section class="rules panel">
+        <h2>GAIA System Constants</h2>
+        <ul>
+          <li>Every character begins in exactly one of five classes.</li>
+          <li>Every character has 12 abilities.</li>
+          <li>Superb abilities equal the class number.</li>
+          <li>$1 USD converts to 100 Duc’ets.</li>
+          <li>Race Type grants Core 4 development points; Race Size grants combat scaling, Challenge, and Surge.</li>
+        </ul>
+      </section>
+    </main>
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
